@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Storefront / Monitor POS Icon -->
+  <rect x="112" y="136" width="288" height="192" rx="28" fill="none" stroke="#ffffff" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M184 380h144M256 328v52" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <!-- Digital Ledger Bars inside Screen -->
+  <rect x="156" y="232" width="38" height="56" rx="10" fill="#ffffff"/>
+  <rect x="214" y="196" width="38" height="92" rx="10" fill="#ffffff"/>
+  <rect x="272" y="172" width="38" height="116" rx="10" fill="#a7f3d0"/>
+  <circle cx="344" cy="196" r="18" fill="#a7f3d0"/>
+</svg>
